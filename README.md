@@ -98,21 +98,7 @@ const balamurugan: Developer = {
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=flat-square&logo=visual-studio-code&logoColor=white)
 
-### 🧠 DSA Focus Areas
-![Arrays](https://img.shields.io/badge/Arrays-informational?style=flat-square)
-![Strings](https://img.shields.io/badge/Strings-informational?style=flat-square)
-![Linked List](https://img.shields.io/badge/Linked%20List-informational?style=flat-square)
-![Stack](https://img.shields.io/badge/Stack-informational?style=flat-square)
-![Queue](https://img.shields.io/badge/Queue-informational?style=flat-square)
-![Binary Search](https://img.shields.io/badge/Binary%20Search-informational?style=flat-square)
-![Trees](https://img.shields.io/badge/Trees-informational?style=flat-square)
-![Graphs](https://img.shields.io/badge/Graphs-informational?style=flat-square)
-![Dynamic Programming](https://img.shields.io/badge/Dynamic%20Programming-informational?style=flat-square)
-![Greedy](https://img.shields.io/badge/Greedy-informational?style=flat-square)
-![Sorting](https://img.shields.io/badge/Sorting-informational?style=flat-square)
-![STL](https://img.shields.io/badge/STL-informational?style=flat-square)
 
----
 ## 💻 Competitive Programming Stats
 
 <div align="center">
