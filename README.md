@@ -89,7 +89,9 @@ const balamurugan: Developer = {
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-blue?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-blue?style=flat-square)
 ![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-red?style=flat-square)
+
 
 ### 🔩 Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
