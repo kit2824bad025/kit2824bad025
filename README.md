@@ -148,7 +148,7 @@ A full-stack web application for seamless flight search, booking, reservation ma
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
 ![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
 
-[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/kit2824bad025)
+[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/kit2824bad025/Flight-management)
 
 </td>
 
@@ -165,7 +165,7 @@ AI-powered Research Assistant that automates research workflows using multi-agen
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tavily](https://img.shields.io/badge/Tavily-Web_Search-orange?style=flat-square)
 
-[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](YOUR_REPOSITORY_URL)
+[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/kit2824bad025/ResearchMate-AI)
 
 </td>
 
@@ -196,7 +196,7 @@ AI-powered SQL Query Generator that converts natural language questions into SQL
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![LLM](https://img.shields.io/badge/LLM-Powered-412991?style=flat-square)
 
-[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](YOUR_AI_SQL_GENERATOR_REPOSITORY_URL)
+[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/kit2824bad025/AI-SQL-QueryGenerator)
 
 </td>
 
