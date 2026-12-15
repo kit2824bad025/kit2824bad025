@@ -152,18 +152,23 @@ A full-stack web application for seamless flight search, booking, reservation ma
 
 </td>
 
+
 <td width="50%">
 
-### 🥗 NutriSense AI
-AI-powered Health & Nutrition Recommendation System providing BMI prediction, calorie estimation, personalized diet plans, and health insights using Machine Learning.
+### 📚 ResearchMate AI
+AI-powered Research Assistant that automates research workflows using multi-agent AI. Generates comprehensive research reports by combining Gemini AI, LangGraph, and Tavily Search with intelligent web research, information analysis, and PDF report generation.
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine-Learning-blueviolet?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/Gemini-AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-Multi--Agent-blueviolet?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tavily](https://img.shields.io/badge/Tavily-Web_Search-orange?style=flat-square)
 
-[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/kit2824bad025)
+[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](YOUR_REPOSITORY_URL)
 
 </td>
+
 </tr>
 
 <tr>
@@ -183,14 +188,15 @@ Machine Learning application for predicting house prices using feature engineeri
 
 <td width="50%">
 
-### 🎗️ Breast Cancer Protection Using Machine Learning
-Machine Learning-based healthcare application for early breast cancer risk prediction using data preprocessing, feature engineering, and classification algorithms.
+### 🤖 AI SQL Generator
+AI-powered SQL Query Generator that converts natural language questions into SQL queries using Large Language Models. Helps users generate, understand, and execute database queries efficiently without writing SQL manually.
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine-Learning-blueviolet?style=flat-square)
+![AI](https://img.shields.io/badge/Artificial-Intelligence-blueviolet?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM-Powered-412991?style=flat-square)
 
-[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/kit2824bad025)
+[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](YOUR_AI_SQL_GENERATOR_REPOSITORY_URL)
 
 </td>
 
